@@ -6,5 +6,5 @@
     - [Contests++](https://github.com/infarcactus-HH/Contests-plus-plus), better contest page
     - [Several QoL](https://github.com/infarcactus-HH/HH-Several_QoL), even more QoL (It's important to check the options for this one)
 - All "Official" [script list](https://forum.kinkoid.com/index.php?/topic/22072-community-scripts-links-in-op/) (not recommended to use both version of HH++, read what you install)
-- Once you have installed, top right of home menu you'll see a new icon, where you'll be able to access the options  
-[Insert image]
+- Once you have installed, top right of home page you'll see a new icon, where you'll be able to access the options  
+<img width="583" height="770" alt="image" src="https://github.com/user-attachments/assets/0a8a5359-a1cd-450c-b504-759c440abaa6" />
