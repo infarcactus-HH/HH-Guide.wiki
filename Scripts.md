@@ -1,4 +1,4 @@
-- Install Tampermonkey (or Violentmonkey) :monkey_face: 
+- Install [Tampermonkey](https://www.tampermonkey.net) (or Violentmonkey) :monkey_face: 
 - Check this https://www.tampermonkey.net/faq.php?q=Q209 (might also need to close & reopen browser if you see scripts not working)
 - Recommended scripts : 
     - [BDSM fork of HH++]( https://raw.githubusercontent.com/zoop0kemon/hh-plus-plus/main/dist/hh-plus-plus.user.js) , a bunch of QoL
