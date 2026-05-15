@@ -6,5 +6,6 @@
     - [Contests++](https://github.com/infarcactus-HH/Contests-plus-plus/raw/refs/heads/main/Contests-plus-plus.user.js), better contest page
     - [Several QoL](https://github.com/infarcactus-HH/HH-Several_QoL/raw/refs/heads/main/dist/userscript.user.js), even more QoL (It's important to check the options for this one)
 - All "Official" [script list](https://forum.kinkoid.com/index.php?/topic/22072-community-scripts-links-in-op/) (not recommended to use both version of HH++, read what you install)
+### When you encounter a bug, deactivate all scripts and try again to see if it's not script related
 - Once you have installed, top right of home page you'll see a new icon, where you'll be able to access the options  
 <img width="582" height="768" alt="image" src="https://github.com/user-attachments/assets/0c640660-be0d-40a5-9cf9-1ca7825010e3" />
