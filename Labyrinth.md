@@ -17,5 +17,5 @@ For Hard laby, you should make a sweep team that has the 2 front girls with duck
 
 And maximise :fist: then :kiss: like before
 
-Using the shop to buy girl fragments is now viable, and you could buy a silver card each laby reset to have one permanently active.
+Using the shop to buy girl fragments is now viable, and you could buy a silver card each laby reset to have one permanently active.  
 Be aware that laby specific girls can **only** appear in laby shop
