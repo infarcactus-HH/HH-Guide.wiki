@@ -1,5 +1,5 @@
 Why are scripts so important ?  
-They give you a lot more info and flexibility on what appears on the game, giving tips, making the game smoother, which makes them almost mandatory for any player that wants to have a good time In Game
+They give you a lot more info and flexibility on what appears in game, giving tips, making the game smoother, which makes them almost mandatory for any player that wants to have a good time In Game
 
 - Install [Tampermonkey](https://www.tampermonkey.net) (or Violentmonkey) :monkey_face: 
 - Do this or script **won't work** https://www.tampermonkey.net/faq.php?q=Q209 (might also need to close & reopen browser if you see scripts not working)
