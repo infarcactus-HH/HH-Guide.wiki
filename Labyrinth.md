@@ -3,7 +3,7 @@ Laby guide : https://forum.kinkoid.com/index.php?/topic/31789-the-ultimative-tri
 
 ## Level 1 - 499
 
-Laby is a very important game inside the game that refresh every two days and provides players with very important XP, :fist: and :kiss: . Don’t forget about it !
+Laby is a very important part of the game that refresh every two days and provides players with very important XP, :fist: and :kiss: . Don’t forget about it !
 
 The Laby shop will be hard to use at this stage of the game, later on, buying girl shards is usually prefered, with a compromise being :fist: or perfume in the mid-game
 
