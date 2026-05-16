@@ -1,4 +1,4 @@
-Laby guide : https://forum.kinkoid.com/index.php?/topic/31789-the-ultimative-tricks-tips-for-labyrinth/
+Laby guide : https://forum.kinkoid.com/index.php?/topic/31789-the-ultimative-tricks-tips-for-labyrinth/  
 **TLDR** : for easy and normal diffuculty laby : spam 7x fluffers, they’re healers
 
 ## Level 1 - 499
