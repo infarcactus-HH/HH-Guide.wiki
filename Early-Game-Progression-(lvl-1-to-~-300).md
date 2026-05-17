@@ -58,7 +58,8 @@ Then 2nd then 3rd.
 
 </details>  
 
-* Monthly Event & Saphires  
+* Monthly Event & Saphires <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/32fb75ef-2176-4709-97b9-278bd5def81b" />
+
 every 3 months, the cards are a must buy, future you will love you for it (trust me)
 
 That’s it, early game, the other way to spend kobans aren’t that useful, so you may as well enjoy yourself and go get the girls you fancy.   
