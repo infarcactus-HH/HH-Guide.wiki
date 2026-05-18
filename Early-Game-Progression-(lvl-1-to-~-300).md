@@ -1,11 +1,11 @@
 # Important tips
-- Spending kobans on PoPs pretty much nothing else, see [spending kobans](#spend-them)
-- Love raids are for late game
-  - Champion love raids are a scam
-- Don’t go for mythics early game
-- Don’t claim everything the moment you can, a lot of things can be used to snipe contests (if you’re worried of losing stored rewards, you can claim them 3days before event ends, or you can <img src="https://cdn.discordapp.com/emojis/484258821498339360.webp?size=160" height="20"> and buy a card)
+- **Avoid spending kobans early game**. [PoP](https://harem-battle.club/wiki/Harem-Heroes/HH:Places-of-Power)s are the most efficient use for your kobans at that stage of the game ; see [spending kobans](#spend-them)
+- **Love raids are for late game**
+  - Champion love raids are **a scam**
+- **Don’t go for mythics early game** (You need about 10 000 Kobans <img src="https://raw.githubusercontent.com/infarcactus-HH/HH-Guide/refs/heads/main/images/HH_kobans.png" height="22"> to guarantee them, AND 5 Santal perfumes, you most likely won't be able to get that before reaching lvl 300)
+- **Don’t claim everything the moment you can**, a lot of things can be used to snipe contests (if you’re worried of losing stored rewards, you can claim them 3days before event ends, or you can <img src="https://raw.githubusercontent.com/infarcactus-HH/HH-Guide/refs/heads/main/images/Discord_WhaleSeason.webp" height="20"> and buy a (silver) card)
 
-# Kobans <img src="https://nutaku.haremheroes.com/images/pictures/design/ic_topbar_hard_currency.png" height="28"> - earn them, spend them
+# Kobans <img src="https://raw.githubusercontent.com/infarcactus-HH/HH-Guide/refs/heads/main/images/HH_kobans.png" height="28"> - earn them, spend them
 There are 2 sites for HH :
 - hentaiheroes.com (aka .com)
 - nutaku
@@ -58,7 +58,7 @@ Then 2nd then 3rd.
 
 </details>  
 
-* Monthly Event & Saphires <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/32fb75ef-2176-4709-97b9-278bd5def81b" />
+* Monthly Event & Sapphires <img width="30" height="30" alt="image" src="https://raw.githubusercontent.com/infarcactus-HH/HH-Guide/refs/heads/main/images/HH_sapphire.png" />
 
 every 3 months, the cards are a must buy to get saphires, future you will love you for it (trust me)
 
@@ -67,3 +67,42 @@ It won’t be efficient, but you’ll be happy !
 (lvl 300 is a good time to start thinking about mythics, a huge koban sink)
 
 ### 
+
+
+# Building your first PvP Team <img src="https://raw.githubusercontent.com/infarcactus-HH/HH-Guide/refs/heads/main/images/HH_league.png" height="28"> - League&Season
+Early game, it will be tempting to upgrade whatever girls the game tell you is stronger, then put them into your team (what players usually call "autofill"). This is a trap.  
+It will make you stronger for the week indeed, but every monday, blessings will rotate and new girls will get boosted and you'll most likely need to upgrade new girls all over again.  
+
+Our advice for the early game is to pick any seven 5 stars girls you fancy and make them your first "stable team". Later in the game, you'll be able to make a *real* stable team with synergies, but this isn't acessible to a beginner.
+
+You may rightfully wonder, "won't that make me weaker ?". Yes it will, but it will also make your ressources use that much more efficient  
+Introducing : growth in team strenght :
+
+<img alt="powerLevel graph" src="https://raw.githubusercontent.com/Amadevs-Kongroo/HH-science/refs/heads/main/Teams%20maths/images/powerLevel.png" />
+
+Unlocking new lvl caps is very important to make your team stronger, but most importantly, the lvl cap 650 is the biggest threshold : it grants you access to girls 5th skill : their "ult".  
+This ult result in a dramatic boost to your team : this is your ultimate goal to become competitive in league
+
+But this goal is hard to achive :
+to unlock the 650 lvl cap, you need 70 lvl 600 girls
+To unlock the 600 lvl cap, you need 60 lvl 550 girls
+
+For this reason, it’s important to develop good habits : upgrade your 7 favourite girls and just commons after that in order to unlock new level caps as fast as possible. You can get many common girls by using GP10
+<img width="25" height="25" alt="image" src="https://raw.githubusercontent.com/infarcactus-HH/HH-Guide/refs/heads/main/images/Pachinko/GP10.png" /> orbs. WHich you can get from various sources, including PoPs
+
+But how many ressources will you be saving really ? Don't worry, we got another graph for you :
+
+<img alt="powerLevel graph" src="https://raw.githubusercontent.com/Amadevs-Kongroo/HH-science/refs/heads/main/Teams%20maths/images/lvl_cap_unlock_cost.png" />
+
+**With the goal of reach the 650 level cap**  
+Compared to the stategy we just described, using a stable team of seven 5 stars girls and only upgrading commons otherwise :
+- Randomly upgrading girls willy nilly, having a mix of 30 Legendary girls and commons result in :
+    - **18.6%** extra books (10 212 210	xp VS 8 614 032 xp)
+    - **75.8%** extra gems  (120 800 gems VS 68 705 gems)
+- Worse case scenario of only upgrading (hopefully useful) legendary girls :
+    - **50.8%** extra books (12 991 650 xp VS 8 614 032 xp)
+    - **207.7%** extra gems  (211 400 gems VS 68 705 gems)
+
+And you'll really want to unlock level caps as fast as you can to climb until the last 3 leagues : that's where the real kobans rewards are.
+
+If you've read until here, it may be pretty disapointing : instead of telling you how to build a team, this part of the guide tell you about progressing your account, but the truth is, you can't build a decent team early in the game, so instead of trying to play pretend, making the right choices now will allow you to get ahead later in the middle game 
